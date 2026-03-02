@@ -3,17 +3,75 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>SITE DO BATMAN</title>
+    <title >SITE DO BATMAN</title>
     <style>
       *{
         box-sizing: border-box;
       }
       body {
-        margin: 0;
-        color:aliceblue;
+        margin: 2;
+        color:rgb(255, 255, 255);
         background-color: rgb(0, 0, 0);
         font-family: system-ui, arial, sans-serif;
         line-height: 1.5;
+      }
+
+      .container{
+        width: 900px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+
+      .box {
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid rgb(240, 240, 255, 0.30);
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+      }
+
+      h1, h2{
+        color: rgb(255, 211, 0);
+        margin: 0 0 8px;
+      }
+
+      .header-interno p{
+        margin: 0;
+        color: #d1d5db; 
+      }
+
+      P{
+        color:#F2E057;
+      }
+
+      #apresentacao{
+        border-left: 8px solid rgb(255, 221, 0);
+      }
+
+      .nav {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+        flex-wrap: nowrap;
+      }
+
+      .nav-link{
+        color: #000000;
+        display: inline-block;
+        text-decoration: none;
+        background: #F2E057;
+        padding: 8px 10px;
+        border-radius: 10px;
+        font-weight: 700;
+
+
+      }
+
+      .link{
+        color: #F2E057;
+
       }
     </style>
   </head>
@@ -22,7 +80,9 @@
     <div class="container" id="página">
       <header class="box" id="cabeçalho">
         <div class="header-interno">
-          <h1 class="título">Site do Batman</h1>
+          <h1 class="titulo">
+            Site do Batman
+          </h1>
           <p>
             Bem-vindo a Gotham City: <strong>Vigilância</strong>, <em>tecnologia</em> e estratégia
           </p>
@@ -31,9 +91,9 @@
       <nav class="box" id="menu">
         <div class="nav-interno">
           <ul class="nav">
-            <li class="nav-item"><a class="nav-link" href "#apresentacao">Gotham</a>
-              <li class="nav-item"><a class="nav-link" href "#galeria">Galeria</a>
-                <li class="nav-item"><a class="nav-link" href "#tabela">Missões</a>
+            <li class="nav-item"><a class="nav-link" href "#apresentacao">Gotham </a>
+              <li class="nav-item"><a class="nav-link" href "#galeria">Galeria </a>
+                <li class="nav-item"><a class="nav-link" href "#tabela">Missões </a>
           </li>
           </li>
           </li>
@@ -42,8 +102,7 @@
       </nav>
 
       <main id="conteúdo">
-        <div class="row" id="linha-1">
-          <section class="box-panel" id="apresentacao">
+          <section class="box" id="apresentacao">
             <h2>Quem é o Batman?</h2>
             <p>
               Batman (Bruce Wayne) é um personagem da DC Comics que atua como um justiceiro em Gotham.<br> Ele não tem superpoderes:
@@ -58,7 +117,6 @@
                interesses econômicos,<br> falhas nas instituições e o autoritarismo afetam o cotidiano das pessoas, especialmente nas periferias.
             </p>
           </section>
-        </div>
         <section class="box" id="Galeria">
           <h2>Galeria</h2>
           <div class="gallery" id="galeria-imagens">
