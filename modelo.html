@@ -61,17 +61,43 @@
         color: #000000;
         display: inline-block;
         text-decoration: none;
-        background: #F2E057;
+        background:#F2E057;
         padding: 8px 10px;
         border-radius: 10px;
         font-weight: 700;
-
-
       }
 
-      .link{
-        color: #F2E057;
+      .nav-link:hover{
+        background: rgb(255, 200, 0);
+        transform: scale(1.2);
+        transition: 0.4s;
+      }
 
+      .gallery{
+        width: 920px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: nowrap;
+      }
+      
+      .bat-img{
+        width:  220px;
+        height: 120px;
+        border: 2px solid aliceblue;
+        border-radius: 10px;
+      }
+
+      footer p{
+        color:#F2E057;
+        margin: 6px 0 0;
+      }
+      .link{
+        color: #ebe197;
+        text-decoration: none;
+      }
+
+      .link:hover{
+        text-decoration: underline;
       }
     </style>
   </head>
@@ -120,9 +146,9 @@
         <section class="box" id="Galeria">
           <h2>Galeria</h2>
           <div class="gallery" id="galeria-imagens">
-            <img class="bat-img" src="batman1.jpg" alt="batman aura roupa" width="220" height="120">
-            <img class="bat-img" src="batman2.jpg" alt="batman aura olhar" width="220" height="120">
-            <img class="bat-img" src="batman3.jpg" alt="batman aura" width="220" height="120">
+            <img class="bat-img" src="batman1.jpg" alt="batman aura roupa">
+            <img class="bat-img" src="batman2.jpg" alt="batman aura olhar">
+            <img class="bat-img" src="batman3.jpg" alt="batman aura">
           </div>
         </section>
       </main>
